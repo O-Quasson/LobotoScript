@@ -1,0 +1,33 @@
+{
+    "name": "lobotomy-code",
+    "displayName": "Lobotoscript",
+    "version": "0.0.1",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "activationEvents": [
+        "onStartupFinished"
+    ],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "extensao-lobotomy.disparar",
+                "title": "DISPARAR CAOS"
+            }
+        ],
+        "keybindings": [
+            {
+                "command": "extensao-caos.disparar",
+                "key": "ctrl+alt+f",
+                "mac": "cmd+alt+f"
+            }
+        ]
+    },
+    "dependencies": {
+        "sound-play": "^1.1.0"
+    }
+}
